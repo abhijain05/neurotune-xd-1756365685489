@@ -1,17 +1,69 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mvc:View xmlns:mvc="sap.ui.core.mvc"
-  xmlns="sap.m"
-  xmlns:layout="sap.ui.layout"
-  xmlns:form="sap.ui.layout.form"
-  xmlns:core="sap.ui.core"
-  xmlns:richtexteditor="sap.ui.richtexteditor"
-  xmlns:viz="sap.viz.ui5"
-  controllerName="preview.app.controller.JainMitraLandingView"
-  displayBlock="true">
-  <Page title="JainMitraLandingView" enableScrolling="true">
-    <content>
-      <Title id="title_lkrizdz1" text="Jain Mitra Landing Page"/>
-      <Text id="RootContainer"/>
-    </content>
-  </Page>
+<mvc:View
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	controllerName="converted.jainmitralandingview.controller.JainMitraLandingView"
+	displayBlock="true"
+          xmlns:commons="sap.ui.commons">
+	<Page title="Jain Mitra Landing Page">
+		<content>
+			<FlexBox id="RootContainer"
+				direction="Column"
+				alignItems="Stretch"
+				justifyContent="SpaceBetween"
+				width="100%"
+				height="100%">
+				<VBox width="100%">
+					<FlexBox direction="Row" justifyContent="SpaceBetween">
+						<VBox width="50%"
+							alignItems="Start"
+							justifyContent="Center">
+							<Title id="tvMainTitle"
+								text="जैन मित्र"
+								textAlign="Left"
+								level="H1"
+								design="Bold"
+								class="sapUiTinyMarginBottom"/>
+							<Title id="tvSubtitle"
+								text="जैन सोशल मीडिया प्लेटफॉर्म"
+								textAlign="Left"
+								level="H3"
+								class="sapUiSmallMarginBottom"/>
+							<Text id="tvFeature1" text="• जैन समाज के लिए व्यापार, शिक्षा और भक्ति का ऑनलाइन प्लेटफॉर्म"
+								wrapping="true"
+								class="sapUiTinyMarginBottom"/>
+							<Text id="tvFeature2" text="• सभी जैन भजन, कहानियाँ और शास्त्र अब एक ही प्लेटफॉर्म पर उपलब्ध"
+								wrapping="true"
+								class="sapUiTinyMarginBottom"/>
+							<Text id="tvFeature3" text="• आपके शहर और जिनालय की सभी जानकारी अब बस एक क्लिक दूर"
+								wrapping="true"
+								class="sapUiTinyMarginBottom"/>
+							<Text id="tvFeature4" text="• जैन धर्मशाला और जैन भोजनालय की जानकारी एक क्लिक में"
+								wrapping="true"
+								class="sapUiTinyMarginBottom"/>
+							<Text id="tvCallToAction" text="जैन मित्र से जुड़ें, अपनी जैन यात्रा को और आसान बनाएं........" wrapping="true" class="sapUiSmallMarginBottom"/>
+						</VBox>
+						<Image id="imgJainMitraLogo"
+							src="JainMitra/images/jain_mitra_logo.png"
+							alt="Jain Mitra Logo"
+							width="200px"
+							class="sapUiTinyMarginBeginTop"/>
+					</FlexBox>
+					<FlexBox direction="Row" justifyContent="SpaceBetween">
+						<Button id="btnOpenJainMitra"
+							text="Q www.jainmitra.com"
+							tooltip="Click to open Jain Mitra website"
+							type="Emphasized"
+							press="onOpenJainMitra"
+							width="auto"/>
+						<Image id="imgPerson"
+							src="JainMitra/images/jain_person.png"
+							alt="Jain Monk"
+							width="200px"
+							class="sapUiTinyMarginBeginTop"/>
+					</FlexBox>
+				</VBox>
+			</FlexBox>
+		</content>
+	</Page>
 </mvc:View>

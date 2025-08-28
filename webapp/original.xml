@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="JainMitraLandingView">
+    <Title>Jain Mitra Landing Page</Title>
+    <TransparentContainer id="RootContainer" layout="MatrixLayout">
+      <MatrixLayout id="MainMatrixLayout" layoutColCount="2" rowLayout="Independent" cellSpacing="10">
+        <!-- Row 1: Top Left Main Title -->
+        <MatrixData id="md_mainTitle" colIndex="1" rowIndex="1">
+          <TextView id="tvMainTitle" text="जैन मित्र" design="Heading1" semanticColor="BrandColor" wrapping="false"/>
+        </MatrixData>
+        <!-- Row 1: Top Right Logo -->
+        <MatrixData id="md_logo" colIndex="2" rowIndex="1" hAlign="Right">
+          <Image id="imgJainMitraLogo" src="WebDynpro/sap.com/webdynpro.demo/JainMitra/images/jain_mitra_logo.png" alt="Jain Mitra" tooltip="Jain Mitra Platform"/>
+        </MatrixData>
+
+        <!-- Row 2: Top Left Subtitle -->
+        <MatrixData id="md_subtitle" colIndex="1" rowIndex="2">
+          <TextView id="tvSubtitle" text="जैन सोशल मीडिया प्लेटफॉर्म" design="Heading3" wrapping="false"/>
+        </MatrixData>
+        <!-- Col 2 is empty in this row -->
+
+        <!-- Row 3: Feature 1 & Start of Person Image (spanning multiple rows) -->
+        <MatrixData id="md_feature1" colIndex="1" rowIndex="3">
+          <TextView id="tvFeature1" text="• जैन समाज के लिए व्यापार, शिक्षा और भक्ति का ऑनलाइन प्लेटफॉर्म" wrapping="true"/>
+        </MatrixData>
+        <MatrixData id="md_personImage" colIndex="2" rowIndex="3" rowSpan="6" vAlign="Bottom" hAlign="Right">
+          <Image id="imgPerson" src="WebDynpro/sap.com/webdynpro.demo/JainMitra/images/jain_person.png" alt="Jain Monk" tooltip="Jain Mitra Guiding Spirit"/>
+        </MatrixData>
+
+        <!-- Row 4: Feature 2 -->
+        <MatrixData id="md_feature2" colIndex="1" rowIndex="4">
+          <TextView id="tvFeature2" text="• सभी जैन भजन, कहानियाँ और शास्त्र अब एक ही प्लेटफॉर्म पर उपलब्ध" wrapping="true"/>
+        </MatrixData>
+
+        <!-- Row 5: Feature 3 -->
+        <MatrixData id="md_feature3" colIndex="1" rowIndex="5">
+          <TextView id="tvFeature3" text="• आपके शहर और जिनालय की सभी जानकारी अब बस एक क्लिक दूर" wrapping="true"/>
+        </MatrixData>
+
+        <!-- Row 6: Feature 4 -->
+        <MatrixData id="md_feature4" colIndex="1" rowIndex="6">
+          <TextView id="tvFeature4" text="• जैन धर्मशाला और जैन भोजनालय की जानकारी एक क्लिक में" wrapping="true"/>
+        </MatrixData>
+
+        <!-- Row 7: Call to Action Text -->
+        <MatrixData id="md_callToAction" colIndex="1" rowIndex="7">
+          <TextView id="tvCallToAction" text="जैन मित्र से जुड़ें, अपनी जैन यात्रा को और आसान बनाएं........" design="Standard" wrapping="true"/>
+        </MatrixData>
+
+        <!-- Row 8: URL Button -->
+        <MatrixData id="md_openButton" colIndex="1" rowIndex="8">
+          <Button id="btnOpenJainMitra" text="Q www.jainmitra.com" tooltip="Click to open Jain Mitra website" design="Emphasized" width="280px" onAction="onActionOpenJainMitra"/>
+        </MatrixData>
+      </MatrixLayout>
+    </TransparentContainer>
+  </View>
+  <Controller name="JainMitraLandingViewController">
+    <Method name="onActionOpenJainMitra">
+      <Parameters>
+        <Parameter name="event" type="com.sap.tc.webdynpro.progmodel.api.IWDEvent"/>
+      </Parameters>
+      <Implementation>
+        <!-- Business logic: Open the Jain Mitra website in a new browser window/tab -->
+        <!-- Example: com.sap.tc.webdynpro.clientserver.appstart.WDWebResource webResource = com.sap.tc.webdynpro.clientserver.appstart.WDWebResource.getWebResource("https://www.jainmitra.com"); -->
+        <!-- webResource.openInNewWindow("JainMitraWindow"); -->
+      </Implementation>
+    </Method>
+  </Controller>
+</WebDynpro>
